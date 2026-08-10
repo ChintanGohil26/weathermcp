@@ -1,0 +1,2 @@
+# Databricks App Configuration for Weather Prediction Agent MCP Server
+command: ["python", "weather_mcp_server.py"]
